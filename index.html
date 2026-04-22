@@ -1,0 +1,37 @@
+!DOCTYPE html>
+<html>
+<head>
+    <title>SIHEOP</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<h1>SIHEOP Dynamic System</h1>
+
+<div class="box">
+    <input id="people" placeholder="People">
+    <input id="temp" placeholder="Temperature">
+
+    <select id="ventilation">
+        <option value="low">Low</option>
+        <option value="medium">Medium</option>
+        <option value="high">High</option>
+    </select>
+
+    <select id="air">
+        <option value="good">Good</option>
+        <option value="moderate">Moderate</option>
+        <option value="poor">Poor</option>
+    </select>
+      <button onclick="analyze()">Analyze</button>
+</div>
+
+<div id="result"></div>
+<ul id="suggestions"></ul>
+
+<canvas id="chart"></canvas>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
